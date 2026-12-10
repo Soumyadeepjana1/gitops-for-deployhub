@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: flask-website
-          image: soumyadeep7872/flask-website:initial
+          image: soumyadeep7872/flask-website:0d21fd75
           imagePullPolicy: IfNotPresent
 
           ports:
